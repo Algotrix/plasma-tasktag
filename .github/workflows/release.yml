@@ -1,0 +1,29 @@
+# Creates a GitHub release with the .plasmoid package for every version tag (v1.2.3).
+# The repository is mirrored from Forgejo, so the job is skipped everywhere but on GitHub.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.server_url == 'https://github.com'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build package and create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version="${GITHUB_REF_NAME#v}"
+          test "$(jq -r .KPlugin.Version metadata.json)" = "$version"
+          zip -qr "tasktag-$version.plasmoid" metadata.json contents po README.md LICENSE
+          awk -v v="$version" '/^## /{on = ($2 == v); next} on' CHANGELOG.md > notes.md
+          test -s notes.md
+          gh release create "$GITHUB_REF_NAME" "tasktag-$version.plasmoid" \
+            --verify-tag --title "TaskTag for Plasma $version" --notes-file notes.md

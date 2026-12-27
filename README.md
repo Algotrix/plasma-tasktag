@@ -67,4 +67,4 @@ I've hardly tested it in other environments yet. It runs on my own Kubuntu machi
 
 ## License
 
-GPL-2.0-or-later, see [LICENSE](LICENSE). Versions up to 0.3.1 were MIT.
+GPL-2.0-or-later, see [LICENSE](LICENSE).

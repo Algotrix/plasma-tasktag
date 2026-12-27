@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
 // SPDX-License-Identifier: GPL-2.0-or-later
 //
 // Adds a row to the context menu of the taskbar icons: the presets on the left,

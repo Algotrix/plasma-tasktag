@@ -1,7 +1,8 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Authors": [ { "Name": "Mike" } ],
+        "Authors": [ { "Name": "Algotrix" } ],
+        "BugReportUrl": "https://github.com/Algotrix/plasma-tasktag/issues",
         "Category": "Windows and Tasks",
         "Description": "Tags single windows on their taskbar icon with a color and a text",
         "Description[de]": "Kennzeichnet einzelne Fenster auf ihrem Symbol in der Leiste mit Farbe und Text",
@@ -9,7 +10,8 @@
         "Id": "org.algotrix.tasktag",
         "License": "GPL-2.0-or-later",
         "Name": "TaskTag for Plasma",
-        "Version": "0.7.1"
+        "Version": "0.7.1",
+        "Website": "https://github.com/Algotrix/plasma-tasktag"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
 }

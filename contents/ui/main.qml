@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
 // SPDX-License-Identifier: GPL-2.0-or-later
 //
 // TaskTag: tags single windows on their taskbar icon with a color and a text.

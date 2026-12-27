@@ -63,7 +63,7 @@ English and German are included, Plasma picks the language.
 
 Most of the code was written by AI (Claude). The idea, the design and the decisions are mine.
 
-I've hardly tested it in other environments yet. It runs on my own Kubuntu machine and in a virtual test session with Plasma 6.6. If something looks off on your setup, let me know.
+I've hardly tested it in other environments yet. It runs on my own Kubuntu machine and in virtual test sessions with Plasma 6.6 and 6.7. On 6.4 it works too, but the row in the menu sits a few pixels off. Other versions are untested. If something looks off on your setup, let me know.
 
 ## License
 

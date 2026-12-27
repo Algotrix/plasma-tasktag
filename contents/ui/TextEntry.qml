@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
 // SPDX-License-Identifier: GPL-2.0-or-later
 // A text field with one or two lines. Enter goes on to the second line, and is
 // reported as accepted in the last one.

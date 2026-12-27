@@ -1,4 +1,5 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
+// SPDX-FileCopyrightText: 2012-2013 Eike Hein <hein@kde.org>
 // SPDX-License-Identifier: GPL-2.0-or-later
 //
 // Sits on top of one taskbar icon and shows its tag: the colored shape on the
@@ -56,8 +57,8 @@ Item {
     readonly property bool textShown: widen && room >= (titled ? minimumTitleRoom : Math.min(textWidth, Math.ceil(metrics.advanceWidth(shortText))))
 
     // SPECIAL CASE FOR PLASMA 6: the numbers of "LayoutMetrics.js" in KDE's
-    // taskbar (preferredMaxWidth and spaceRequiredToShowText), which the taskbar
-    // with icons only does not use itself.
+    // taskbar (preferredMaxWidth and spaceRequiredToShowText, by Eike Hein),
+    // which the taskbar with icons only does not use itself.
     readonly property int minimumTitleRoom: Math.round(Kirigami.Units.gridUnit * 1.5)
     readonly property real titledWidth: {
         const spacing = Kirigami.Settings.tabletMode ? 3 : iconSpacing || 1;

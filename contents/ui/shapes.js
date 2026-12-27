@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
 // SPDX-License-Identifier: GPL-2.0-or-later
 
 // All shapes, in the order of the settings. To add one, add it here and in name():

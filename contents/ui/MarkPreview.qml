@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
 // SPDX-License-Identifier: GPL-2.0-or-later
 // A shape as a small symbol, for the menu and the settings. Small shapes are
 // smaller here, too. A thin frame stands for the entry if the shape is in its corner.

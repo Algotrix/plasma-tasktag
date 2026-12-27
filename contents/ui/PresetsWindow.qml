@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
 // SPDX-License-Identifier: GPL-2.0-or-later
 // Changes the presets. They only change when they are saved, and the window does
 // not close before it is clear what should happen with the changes.

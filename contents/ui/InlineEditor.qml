@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Mike
+// SPDX-FileCopyrightText: 2026 Algotrix
 // SPDX-License-Identifier: GPL-2.0-or-later
 // The text field that takes the place of the one in the context menu. An open
 // menu keeps the keyboard for itself, so nothing can be typed in the menu.

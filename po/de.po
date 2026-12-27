@@ -1,0 +1,147 @@
+# German translation of TaskTag for Plasma.
+# SPDX-FileCopyrightText: 2026 Mike
+# SPDX-License-Identifier: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: TaskTag for Plasma\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 14:13+0000\n"
+"PO-Revision-Date: 2026-12-26 12:00+0100\n"
+"Last-Translator: Mike\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: contents/ui/LookEditor.qml
+msgid "Color"
+msgstr "Farbe"
+
+#: contents/ui/LookEditor.qml
+msgid "Custom…"
+msgstr "Eigene …"
+
+#: contents/ui/LookEditor.qml
+msgid "Shape"
+msgstr "Form"
+
+#: contents/ui/LookEditor.qml
+msgid "Opacity"
+msgstr "Deckkraft"
+
+#: contents/ui/LookEditor.qml
+#, javascript-format
+msgctxt "opacity in percent"
+msgid "%1%"
+msgstr "%1 %"
+
+#: contents/ui/LookEditor.qml
+msgid "Choose a color"
+msgstr "Farbe wählen"
+
+#: contents/ui/MenuColors.qml
+msgctxt "placeholder in a narrow text field"
+msgid "Text"
+msgstr "Text"
+
+#: contents/ui/PresetRow.qml
+msgid "Preset %1"
+msgstr "Preset %1"
+
+#: contents/ui/PresetsWindow.qml
+msgid "Presets"
+msgstr "Presets"
+
+#: contents/ui/PresetsWindow.qml
+msgid "The presets are the colors in the context menu. Windows that are already tagged keep their look."
+msgstr "Die Presets sind die Farben im Kontextmenü. Schon markierte Fenster behalten ihr Aussehen."
+
+#: contents/ui/PresetsWindow.qml
+msgid "Default"
+msgstr "Standard"
+
+#: contents/ui/PresetsWindow.qml
+msgid "Reset this preset to its default"
+msgstr "Dieses Preset auf den Standard zurücksetzen"
+
+#: contents/ui/PresetsWindow.qml
+msgid "Save the changes?"
+msgstr "Änderungen speichern?"
+
+#: contents/ui/PresetsWindow.qml
+msgid "Close"
+msgstr "Schließen"
+
+#: contents/ui/PresetsWindow.qml
+msgid "Discard"
+msgstr "Verwerfen"
+
+#: contents/ui/PresetsWindow.qml
+msgid "Save"
+msgstr "Speichern"
+
+#: contents/ui/SettingsWindow.qml
+msgid "This window has been closed."
+msgstr "Das Fenster ist inzwischen geschlossen."
+
+#: contents/ui/SettingsWindow.qml
+msgid "Text next to the icon, up to two lines"
+msgstr "Text neben dem Symbol, bis zu zwei Zeilen"
+
+#: contents/ui/SettingsWindow.qml
+msgid "Clear text"
+msgstr "Text löschen"
+
+#: contents/ui/SettingsWindow.qml
+msgid "Window title"
+msgstr "Fenstertitel"
+
+#: contents/ui/SettingsWindow.qml
+msgid "Show the window title instead of your own text"
+msgstr "Den Titel des Fensters statt eines eigenen Textes zeigen"
+
+#: contents/ui/SettingsWindow.qml
+msgid "Presets…"
+msgstr "Presets …"
+
+#: contents/ui/SettingsWindow.qml
+msgid "Change the colors in the context menu"
+msgstr "Die Farben im Kontextmenü ändern"
+
+#: contents/ui/SettingsWindow.qml
+msgid "Remove color"
+msgstr "Farbe entfernen"
+
+#: contents/ui/shapes.js
+msgid "Circle"
+msgstr "Kreis"
+
+#: contents/ui/shapes.js
+msgid "Small circle"
+msgstr "Kleiner Kreis"
+
+#: contents/ui/shapes.js
+msgid "Circle in the corner"
+msgstr "Kreis im Eck"
+
+#: contents/ui/shapes.js
+msgid "Star"
+msgstr "Stern"
+
+#: contents/ui/shapes.js
+msgid "Small star"
+msgstr "Kleiner Stern"
+
+#: contents/ui/shapes.js
+msgid "Star in the corner"
+msgstr "Stern im Eck"
+
+#: contents/ui/shapes.js
+msgid "Small box"
+msgstr "Kleines Kästchen"
+
+#: contents/ui/shapes.js
+msgid "Box around the whole entry"
+msgstr "Kästchen um den ganzen Eintrag"

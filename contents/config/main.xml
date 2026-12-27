@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="marks" type="String">
+      <label>Tagged windows as JSON: window id to color, shape, opacity, text and title</label>
+      <default>{}</default>
+    </entry>
+    <entry name="presets" type="String">
+      <label>Changed presets as JSON: list of color, shape and opacity in the order of the menu</label>
+      <default>[]</default>
+    </entry>
+  </group>
+</kcfg>

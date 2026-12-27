@@ -1,0 +1,149 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the TaskTag for Plasma package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: TaskTag for Plasma\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 00:33+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/ui/LookEditor.qml
+msgid "Color"
+msgstr ""
+
+#: contents/ui/LookEditor.qml
+msgid "Custom…"
+msgstr ""
+
+#: contents/ui/LookEditor.qml
+msgid "Shape"
+msgstr ""
+
+#: contents/ui/LookEditor.qml
+msgid "Opacity"
+msgstr ""
+
+#: contents/ui/LookEditor.qml
+#, javascript-format
+msgctxt "opacity in percent"
+msgid "%1%"
+msgstr ""
+
+#: contents/ui/LookEditor.qml
+msgid "Choose a color"
+msgstr ""
+
+#: contents/ui/MenuColors.qml
+msgctxt "placeholder in a narrow text field"
+msgid "Text"
+msgstr ""
+
+#: contents/ui/PresetRow.qml
+msgid "Preset %1"
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "Presets"
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "The presets are the colors in the context menu. Windows that are already tagged keep their look."
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "Default"
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "Reset this preset to its default"
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "Save the changes?"
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "Close"
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "Discard"
+msgstr ""
+
+#: contents/ui/PresetsWindow.qml
+msgid "Save"
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "This window has been closed."
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "Text next to the icon, up to two lines"
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "Clear text"
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "Window title"
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "Show the window title instead of your own text"
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "Presets…"
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "Change the colors in the context menu"
+msgstr ""
+
+#: contents/ui/SettingsWindow.qml
+msgid "Remove color"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Circle"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Small circle"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Circle in the corner"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Star"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Small star"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Star in the corner"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Small box"
+msgstr ""
+
+#: contents/ui/shapes.js
+msgid "Box around the whole entry"
+msgstr ""

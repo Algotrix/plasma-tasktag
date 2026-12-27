@@ -28,7 +28,7 @@ Your tags and presets survive that.
 
 Right-click a taskbar icon. The new row has six presets, a text field, `T` to show the window title, `…` for the settings and a red X that clears the tag.
 
-<img src="docs/usage.gif" width="520" alt="Tagging a terminal with a red circle and the text prod from the context menu">
+<img src="docs/usage.gif" width="600" alt="Tagging a terminal with a red circle and the text prod from the context menu, then the one next to it with a yellow circle">
 
 `T` shows the window title instead, and it follows along when the title changes. Your own text isn't lost, it comes back when you turn the title off.
 
